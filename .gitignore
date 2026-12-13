@@ -1,3 +1,4 @@
 /.env
 /__pycache__
 /skeleton/__pycache__
+.vscode
